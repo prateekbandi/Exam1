@@ -7,8 +7,8 @@
 void integerDoubler(std::string inputFile, std::string outputFile) {
     std::ifstream inputFileStream(inputFile, std::ios::binary);
     std::ofstream outputFileStream(outputFile, std::ios::binary);
-    int line;
-    std::vector <int> numbers;
+    uint32_t line;
+    std::vector <uint32_t> numbers;
     while (inputFileStream.getline(reinterpret_cast<char*>(&line), sizeof(line))) {
         numbers.push_back(line);
     }
